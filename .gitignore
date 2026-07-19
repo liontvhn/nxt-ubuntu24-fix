@@ -1,0 +1,6 @@
+*.log
+*.pcap
+*.deb
+*.bak
+backup/
+tmp/
